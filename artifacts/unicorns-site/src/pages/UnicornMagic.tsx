@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AppStoreButton from "@/components/AppStoreButton";
+import { APP_STORE_LINKS } from "@/lib/appStoreLinks";
 import FaqSection from "@/components/FaqSection";
 import { Wand2, BookOpen, Palette, FlaskConical, Gamepad2, ShieldCheck, WifiOff, Star, Volume2, Heart } from "lucide-react";
 import dressImg from "@assets/01_dress_1782164024060.jpg";
@@ -152,7 +153,7 @@ export default function UnicornMagic() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <AppStoreButton data-testid="button-magic-hero-app-store" />
+              <AppStoreButton href={APP_STORE_LINKS.unicornMagic} data-testid="button-magic-hero-app-store" />
             </div>
 
             <div className="flex items-center gap-8 mt-8">
@@ -372,7 +373,7 @@ export default function UnicornMagic() {
             Download once. Everything unlocked.
           </p>
           <div className="flex justify-center">
-            <AppStoreButton data-testid="button-magic-cta-app-store" />
+            <AppStoreButton href={APP_STORE_LINKS.unicornMagic} data-testid="button-magic-cta-app-store" />
           </div>
         </motion.div>
       </section>

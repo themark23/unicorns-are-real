@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AppStoreButton from "@/components/AppStoreButton";
+import { APP_STORE_LINKS } from "@/lib/appStoreLinks";
 import FaqSection from "@/components/FaqSection";
 import { Leaf, ShieldCheck, WifiOff, Star, Ban, Smile } from "lucide-react";
 
@@ -146,11 +147,11 @@ export default function UnicornValley() {
             </h1>
 
             <p className="text-lg leading-relaxed mb-8" style={{ color: "hsl(265, 15%, 62%)" }}>
-              A magical play world for kids ages 4–11, designed to spark imagination one sparkle at a time. Five enchanting unicorn friends. Six breathtaking hand-painted worlds. Ten hidden magical items to discover in each.
+              A magical play world for kids ages 4–11, designed to spark imagination one sparkle at a time. Five enchanting unicorn friends. Six breathtaking worlds. Ten hidden magical items to discover in each.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <AppStoreButton data-testid="button-valley-hero-app-store" />
+              <AppStoreButton href={APP_STORE_LINKS.unicornValley} data-testid="button-valley-hero-app-store" />
             </div>
 
             <div className="flex items-center gap-8 mt-8">
@@ -274,7 +275,7 @@ export default function UnicornValley() {
               <span className="gradient-text">Magical Worlds</span>
             </h2>
             <p className="text-sm max-w-md mx-auto" style={{ color: "hsl(265, 15%, 55%)" }}>
-              Each scene is hand-painted with its own landscape, colour palette, background music, and 10 unique hidden items.
+              Each scene has its own landscape, colour palette, background music, and 10 unique hidden items.
             </p>
           </motion.div>
 
@@ -396,7 +397,7 @@ export default function UnicornValley() {
             Download once. Play forever.
           </p>
           <div className="flex justify-center">
-            <AppStoreButton data-testid="button-valley-cta-app-store" />
+            <AppStoreButton href={APP_STORE_LINKS.unicornValley} data-testid="button-valley-cta-app-store" />
           </div>
         </motion.div>
       </section>

@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AppStoreButton from "@/components/AppStoreButton";
+import { APP_STORE_LINKS } from "@/lib/appStoreLinks";
 import { Sparkles, ArrowRight } from "lucide-react";
 
 const floatingParticles = Array.from({ length: 18 }, (_, i) => ({
@@ -110,7 +111,7 @@ export default function Home() {
             className="text-lg md:text-xl leading-relaxed mb-10 max-w-xl mx-auto"
             style={{ color: "hsl(265, 15%, 62%)" }}
           >
-            Unicorn Magic Playhouse is a magical activity app for kids — dress unicorns, feed them, and play together. Unicorn Valley is a free-play world where kids drag five unicorn friends across six hand-painted scenes. And in Alicorn Adventure, those same friends grow wings and fly.
+            Unicorn Magic Playhouse is a magical activity app for kids — dress unicorns, feed them, and play together. Unicorn Valley is a free-play world where kids drag five unicorn friends across six magical scenes. And in Alicorn Adventure, those same friends grow wings and fly.
           </motion.p>
 
           <motion.div
@@ -235,7 +236,7 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col gap-3">
-                <AppStoreButton data-testid="button-magic-app-store-card" />
+                <AppStoreButton href={APP_STORE_LINKS.unicornMagic} data-testid="button-magic-app-store-card" />
                 <Link href="/unicorn-magic" data-testid="link-magic-learn-more">
                   <motion.span
                     whileHover={{ x: 4 }}
@@ -273,18 +274,18 @@ export default function Home() {
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium mb-4 w-fit"
                 style={{ background: "rgba(45, 212, 191, 0.12)", color: "hsl(177, 60%, 65%)" }}
               >
-                <span>Cozy Sim Game</span>
+                <span>Free-Play World</span>
               </div>
 
               <h3 className="text-2xl font-serif font-semibold mb-3" style={{ color: "hsl(177, 30%, 90%)" }}>
                 Unicorn Valley
               </h3>
               <p className="text-sm leading-relaxed mb-6 flex-grow" style={{ color: "hsl(265, 15%, 60%)" }}>
-                Cultivate a lush, enchanted valley where unicorns roam freely. Build meadows, craft magical items, breed rare unicorns, and witness mystical events that transform your world. A peaceful life sim with endless wonder.
+                A free-play world for little imaginations. Drag five unicorn friends across six magical scenes, from a sunny beach to outer space, and hunt for the hidden magical items in each one. No ads, no in-app purchases, no rules.
               </p>
 
               <div className="flex flex-col gap-3">
-                <AppStoreButton data-testid="button-valley-app-store-card" />
+                <AppStoreButton href={APP_STORE_LINKS.unicornValley} data-testid="button-valley-app-store-card" />
                 <Link href="/unicorn-valley" data-testid="link-valley-learn-more">
                   <motion.span
                     whileHover={{ x: 4 }}

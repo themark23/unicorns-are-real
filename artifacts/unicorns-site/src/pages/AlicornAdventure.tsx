@@ -3,30 +3,31 @@ import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Sparkles, ArrowRight, Timer, Hand, ShieldCheck, Gem } from "lucide-react";
-import celestiaImg from "@assets/celestia-no-bg.png";
-import orionImg from "@assets/orion-no-bg.png";
-import lumiImg from "@assets/lumi-no-bg.png";
-import cometImg from "@assets/comet-no-bg.png";
-import twinkleImg from "@assets/twinkle-no-bg.png";
+// Portraits cropped from the in-game "Pick your unicorn" screen (version 1.1).
+import celestiaImg from "@assets/alicorn-v11-portrait-celestia.jpg";
+import orionImg from "@assets/alicorn-v11-portrait-orion.jpg";
+import lumiImg from "@assets/alicorn-v11-portrait-lumi.jpg";
+import cometImg from "@assets/alicorn-v11-portrait-comet.jpg";
+import twinkleImg from "@assets/alicorn-v11-portrait-twinkle.jpg";
 import sceneBeach from "@assets/scene-beach_1782164751360.jpg";
 import sceneForest from "@assets/scene-forest_1782164751361.jpg";
 import sceneSpace from "@assets/scene-space_1782164751363.jpg";
 import sceneGarden from "@assets/scene-garden_1782164751362.jpg";
 import sceneCastle from "@assets/scene-castle_1782164751360.jpg";
-import shotPickUnicorn from "@assets/alicorn-01-pick-unicorn.jpg";
-import shotPickWorld from "@assets/alicorn-02-pick-world.jpg";
-import shotCrystalCity from "@assets/alicorn-03-crystal-city.jpg";
-import shotOuterSpace from "@assets/alicorn-04-outer-space.jpg";
-import shotResults from "@assets/alicorn-05-results.jpg";
+import shotPickUnicorn from "@assets/alicorn-v11-01-pick-unicorn.jpg";
+import shotPickWorld from "@assets/alicorn-v11-02-pick-world.jpg";
+import shotRainbowBeach from "@assets/alicorn-v11-03-rainbow-beach.jpg";
+import shotOuterSpace from "@assets/alicorn-v11-04-outer-space.jpg";
+import shotResults from "@assets/alicorn-v11-05-results.jpg";
 
 const GOLD = "hsl(38, 90%, 72%)";
 
 const alicorns = [
-  { name: "Celestia", img: celestiaImg, scale: 1.0,  trait: "Star horn" },
-  { name: "Orion",    img: orionImg,    scale: 1.6,  trait: "Moon horn" },
-  { name: "Lumi",     img: lumiImg,     scale: 1.55, trait: "Rainbow mane" },
-  { name: "Comet",    img: cometImg,    scale: 1.6,  trait: "Sun horn" },
-  { name: "Twinkle",  img: twinkleImg,  scale: 1.45, trait: "Littlest flyer" },
+  { name: "Celestia", img: celestiaImg, trait: "Star horn" },
+  { name: "Orion",    img: orionImg,    trait: "Moon horn" },
+  { name: "Lumi",     img: lumiImg,     trait: "Rainbow mane" },
+  { name: "Comet",    img: cometImg,    trait: "Sun horn" },
+  { name: "Twinkle",  img: twinkleImg,  trait: "Littlest flyer" },
 ];
 
 const worlds = [
@@ -59,11 +60,11 @@ const screens = [
     iconColor: "hsl(177, 60%, 65%)",
   },
   {
-    label: "Crystal City",
-    title: "Weave between glowing towers",
+    label: "Rainbow Beach",
+    title: "Swoop under the rainbow",
     description:
-      "Soar through a city of giant gemstone spires under a violet sky. Crystals drift in the open air between the towers, and a trail of glitter follows wherever you fly.",
-    image: shotCrystalCity,
+      "Glide over palm trees, sandcastles and beach umbrellas beneath a giant rainbow, scooping up the crystals floating in the sky. Just drag a finger to steer.",
+    image: shotRainbowBeach,
     color: "rgba(236, 72, 153, 0.13)",
     border: "rgba(236, 72, 153, 0.28)",
     iconColor: "hsl(330, 80%, 78%)",
@@ -335,8 +336,8 @@ export default function AlicornAdventure() {
                   <img
                     src={a.img}
                     alt={a.name}
-                    className="object-contain"
-                    style={{ height: "104px", width: "auto", transform: `scale(${a.scale})` }}
+                    className="rounded-full object-cover"
+                    style={{ height: "104px", width: "104px" }}
                   />
                 </div>
                 <div className="text-lg font-serif font-semibold" style={{ color: "hsl(38, 40%, 92%)" }}>

@@ -1,11 +1,11 @@
 import { motion } from "framer-motion";
 
 interface AppStoreButtonProps {
-  href?: string;
+  href: string;
   "data-testid"?: string;
 }
 
-export default function AppStoreButton({ href = "https://apps.apple.com", "data-testid": testId }: AppStoreButtonProps) {
+export default function AppStoreButton({ href, "data-testid": testId }: AppStoreButtonProps) {
   return (
     <motion.a
       href={href}
